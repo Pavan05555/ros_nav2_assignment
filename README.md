@@ -126,5 +126,3 @@ We’re excited to see how you approach this task. Good luck, and happy coding! 
 
 ## Contact Info 
  - Name: Pavan Kumar Pavada
- - Contact number: 9347582095
- - Email Address: pavankumarpavada2005@gmail.com
